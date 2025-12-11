@@ -1,0 +1,81 @@
+/* --- SECCIÓN CONTACTO --- */
+#contacto {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* TITULOS */
+#contacto h2,
+#contacto h3 {
+    color: #222;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+/* TEXTO PRINCIPAL */
+#contacto p {
+    color: #555;
+    font-size: 1.05rem;
+}
+
+/* BOTÓN DE WHATSAPP */
+#contacto .btn-success {
+    background-color: #25D366 !important;
+    border: none;
+    font-size: 1.15rem;
+    border-radius: 50px;
+    padding: 12px 30px;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+    transition: 0.3s ease;
+}
+
+#contacto .btn-success:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.5);
+}
+
+/* SEPARADOR */
+#contacto hr {
+    width: 80px;
+    height: 3px;
+    background: #25D366;
+    border: none;
+    margin: 2.5rem auto;
+    border-radius: 20px;
+}
+
+/* MAPA */
+#contacto iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+#contacto iframe:hover {
+    transform: scale(1.01);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #contacto p {
+        font-size: 1rem;
+    }
+
+    #contacto iframe {
+        height: 300px;
+    }
+}

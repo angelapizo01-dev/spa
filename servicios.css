@@ -1,0 +1,21 @@
+.service-img {
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.service-card {
+    border: none;
+    transition: transform .3s ease, box-shadow .3s ease;
+    border-radius: 12px;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.precio {
+    color: #ff0095;
+    font-size: 1.1rem;
+}
